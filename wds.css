@@ -1,0 +1,21 @@
+header{
+    background-color: rgb(233, 229, 236);
+    text-align: center;
+}
+
+.intro{
+background-color: brown;
+}
+
+footer{
+    background-color: brown;
+}
+
+.gradient-section{
+    background-color: brown
+    text-align: justify;
+}
+
+.list-section{
+    color: brown;
+}
